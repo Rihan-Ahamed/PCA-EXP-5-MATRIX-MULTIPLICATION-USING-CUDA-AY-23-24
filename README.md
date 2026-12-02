@@ -1,9 +1,9 @@
 # PCA-EXP-5-MATRIX-MULTIPLICATION-USING-CUDA-AY-23-24
 
-<h3>ENTER YOUR NAME</h3> Rihan Ahamed S
-<h3>ENTER YOUR REGISTER NO</h3>  212224040276
-<h3>EX. NO</h3> 05
-<h3>DATE</h3>  02.12.2026
+<h3>ENTER YOUR NAME</h3> Rihan Ahamed S<h3>
+  ENTER YOUR REGISTER NO</h3>  212224040276<h3>
+    EX. NO</h3> 05<h3>
+DATE</h3>  02.12.2026<h3>
 <h1> <align=center> MATRIX MULTIPLICATION USING CUDA </h3>
   Implement Matrix Multiplication using GPU.</h3>
 
